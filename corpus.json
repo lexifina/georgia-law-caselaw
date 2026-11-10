@@ -1,0 +1,11 @@
+{
+  "path": "georgia/national/caselaw",
+  "name": "Georgia: case law",
+  "language": "ka",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "ge/national/caselaw",
+  "coverage": "45,484 decisions of the Constitutional Court, the Supreme Court and the courts of appeal of Georgia, one file and one commit each, dated the day made",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
